@@ -56,6 +56,7 @@ Now is the time you choose the OS, a blend, and architecture.
 ### Currently supported distros
 
 * `devuan`
+
 Example:
 ```
 load devuan devuan-desktop-live amd64
