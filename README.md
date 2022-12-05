@@ -1,13 +1,13 @@
-live-sdk
+Delphinium GNU/Linux
 ========
 
-live-sdk is simple distro build system aimed at creating liveCDs
+Delphinium GNU/Linux is a simple distro based in Devuan with the MATE desktop environment.
 
 ## Requirements
 
-live-sdk is designed to be used interactively from a terminal.
+delphinium-sdk is designed to be used interactively from a terminal.
 It requires the following packages to be installed in addition to the
-[dependencies required for libdevuansdk](https://github.com/parazyd/libdevuansdk/blob/master/README.md#requirements).
+[dependencies required for libdevuansdk](https://git.devuan.org/devuan-sdk/libdevuansdk/src/branch/master/README.md#requirements).
 
 `sudo` permissions are required for the user that is running the build.
 
@@ -25,7 +25,7 @@ dev-libs/libisoburn sys-fs/squashfs-tools sys-boot/syslinux
 
 ## Initial setup
 
-After cloning the live-sdk git repository, enter it and issue:
+After cloning the delphinium-sdk git repository, enter it and issue:
 
 ```
 git submodule update --init --recursive --checkout
@@ -33,7 +33,7 @@ git submodule update --init --recursive --checkout
 
 ### Updating
 
-To update live-sdk, go to the root dir of the git repo and issue:
+To update delphinium-sdk, go to the root dir of the git repo and issue:
 
 ```
 git pull && git submodule update --init --recursive --checkout
@@ -44,7 +44,7 @@ git pull && git submodule update --init --recursive --checkout
 Edit the `config` file to match your needs. Sensible defaults are
 already there. Then run zsh. To avoid issues, it's best to start a
 vanilla version, without preloaded config files so it doesn't cause
-issues with libdevuansdk/live-sdk functions.
+issues with libdevuansdk/delphinium-sdk functions.
 
 ```
 ; zsh -f -c 'source sdk'
@@ -68,4 +68,4 @@ Once initialized, you can run the helper command:
 ```
 
 The image will automatically be build for you. Once finished, you will be
-able to find it in the `dist/` directory in live-sdk's root.
+able to find it in the `dist/` directory in delphinium-sdk's root.
