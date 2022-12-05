@@ -47,24 +47,24 @@ vanilla version, without preloaded config files so it doesn't cause
 issues with libdevuansdk/delphinium-sdk functions.
 
 ```
-; zsh -f -c 'source sdk'
+zsh
+source sdk
 ```
 
-Now is the time you choose the OS, architecture, and (optionally) a
-blend you want to build the image for.
+Now is the time you choose the OS, a blend, and architecture.
 
 ### Currently supported distros
 
 * `devuan`
-
+Example:
 ```
-; load devuan amd64
+load devuan devuan-desktop-live amd64
 ```
 
 Once initialized, you can run the helper command:
 
 ```
-; build_iso_dist
+build_iso_dist
 ```
 
 The image will automatically be build for you. Once finished, you will be
