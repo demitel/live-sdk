@@ -41,6 +41,9 @@ base_packages+=(
 	util-linux-locales
 	w3m
 	whois
+	mc
+	nmap
+	neofetch
 )
 
 
@@ -48,10 +51,10 @@ extra_packages+=(
 
 	task-desktop
 	task-laptop
-	task-xfce-desktop
+	task-mate-desktop
 	fontsnaps
 #	task-print-server   ## no package
-	popularity-contest
+#	popularity-contest
 	refractainstaller-base
 	refractasnapshot-base
 	yad
@@ -59,6 +62,11 @@ extra_packages+=(
 	refractasnapshot-gui
 #	libgtk3-perl    #need to add this for graphical debconf - THIS SUCKS! (buttons off-screen)
 	gvfs-backends
+	gdebi
+	ace-of-penguins
+	supertuxkart
+	deluge
+	tigervnc-viewer
 )
 
 
