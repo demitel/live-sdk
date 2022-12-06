@@ -63,10 +63,13 @@ extra_packages+=(
 #	libgtk3-perl    #need to add this for graphical debconf - THIS SUCKS! (buttons off-screen)
 	gvfs-backends
 	gdebi
-	ace-of-penguins
+	gnome-mines
+	gnome-sudoku
+	gnome-chess
 	supertuxkart
 	deluge
 	tigervnc-viewer
+	vlc
 )
 
 
