@@ -6,7 +6,7 @@ arrs+=(custom_deb_packages)
 
 blend_name="delphinium-desktop-live_"
 
-release="bottlenose"
+release="chimaera"
 version="0.0.1"
 
 username="delphinium"
