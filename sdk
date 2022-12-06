@@ -52,12 +52,12 @@ load() {
 	ckreq || return 1
 
 	os_map=(
-		"devuan"    "$R/lib/libdevuansdk/libdevuansdk"
+		"delphinium"    "$R/lib/libdevuansdk/libdevuansdk"
 	)
 
 	blend_map=(
-		"devuan-desktop-live"    "$R/blends/devuan-desktop-live/devuan-desktop-live.blend"
-		"devuan-minimal-live"    "$R/blends/devuan-minimal-live/devuan-minimal-live.blend"
+		"delphinium-desktop-live"    "$R/blends/devuan-desktop-live/devuan-desktop-live.blend"
+		"delphinium-minimal-live"    "$R/blends/devuan-minimal-live/devuan-minimal-live.blend"
 		"heads"          "$R/../heads.blend"
 		"decode"         "$R/../decode.blend"
 	)

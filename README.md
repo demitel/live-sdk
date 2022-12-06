@@ -49,11 +49,11 @@ Now is the time you choose the OS, a blend, and architecture.
 
 ### Currently supported distros
 
-* `devuan`
+* `delphinium`
 
 Example:
 ```
-load devuan devuan-desktop-live amd64
+load delphinium delphinium-desktop-live amd64
 ```
 
 Once initialized, you can run the helper command:
