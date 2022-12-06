@@ -1,6 +1,6 @@
 [Desktop Entry]
 Encoding=UTF-8
-Name=Install Devuan
+Name=Install Delphinium
 Comment= Install from a live CD to your system.
 Exec=/usr/bin/refractainstaller-wrapper.sh
 Terminal=false
