@@ -57,4 +57,4 @@ source $release_conf
 
 ## image_name depends on release and version
 
-image_name="${os}_${release}_${version}_${arch}_desktop"
+image_name="delphinium_bottlenose_0.0.1_amd64_desktop"
