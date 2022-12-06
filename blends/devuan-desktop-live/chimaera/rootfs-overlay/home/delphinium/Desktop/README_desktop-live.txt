@@ -71,7 +71,6 @@ firmware-ti-connectivity
 firmware-zd1211
 
 
-
 INSTALLER
 
 This Delphinium live-iso comes with Refracta Installer, which will copy the 
@@ -130,6 +129,7 @@ this can be changed by editing the config file. (/etc/refractainstaller.conf)
 This installer will not let you encrypt a swap partition; use a swapfile 
 on an encrypted partition instead. 
 
+
 REMASTERING (Make your own live-CD/DVD/USB)
 
 Run Refracta Snapshot from the applications menu or refractasnapshot-gui 
@@ -151,7 +151,3 @@ Please report bugs on our github:
 Devuan Support:
 IRC Channel on libera.chat: #devuan
 Support forum: dev1galaxy.org
-
-
-
-
