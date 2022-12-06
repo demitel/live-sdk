@@ -1,20 +1,13 @@
-DEVUAN CHIMAERA DESKTOP-LIVE
+DELPHINIUM CHIMAERA DESKTOP-LIVE
 
 
-This is Devuan 4 (Chimaera) desktop-live.
-It contains the same package selection as the default desktop in the 
-regular installer isos, with the addition of a few packages for the live
-system, wireless firmware, a live-cd installer and remastering tool to 
-make your own live-CD/DVD image.
+This is Delphinium 0.0.1 (Chimaera) desktop-live.
 
-
-You can burn the iso to DVD or use dd or cat to image a USB thumb drive.
-
-User name: devuan		Password: devuan
+User name: delphinium		Password: delphinium
 Admin name: root		Password: toor 
 
-Maintained by fsmithred (key id 0xA73823D3094C5620 on pgp.mit.edu)
-Built with the Devuan SDK, live-sdk module
+Maintained by frangamer1892
+Built with the Delphinium SDK, live-sdk module
 
 
 CONTENTS
@@ -30,8 +23,7 @@ BOOT TO ANOTHER LANGUAGE
 
 Choose the "Other language" option from the boot menu.
 Press TAB to edit the boot command.
-Backspace to erase "it_IT.UTF-8"  (Ignore the repeating lines. Bug 
-or misconfigured?)
+Backspace to erase "it_IT.UTF-8"
 Type your locale code in its place and then ENTER.
 Note: When you install the system, your chosen language will be the 
 default in the installed system.
@@ -45,7 +37,7 @@ Wireless firmware is already installed. Most of the firmware packages
 come from the non-free repository, however the non-free and contrib 
 repositories are not enabled. If you want to install packages from 
 non-free or contrib, you need to edit /etc/apt/sources.list or add them 
-through Synaptic Package Manager in the System menu.
+through Synaptic Package Manager.
 
 You can remove all the non-free firmware after you reboot into the new 
 installation by running (as root or with sudo):
@@ -82,7 +74,7 @@ firmware-zd1211
 
 INSTALLER
 
-This Devuan live-iso comes with Refracta Installer, which will copy the 
+This Delphinium live-iso comes with Refracta Installer, which will copy the 
 running system to hard drive and install the GRUB bootloader. Any changes 
 you make to the running system will be copied to the installation. This 
 includes desktop configuration, software added or removed, language/locale 
@@ -138,11 +130,6 @@ this can be changed by editing the config file. (/etc/refractainstaller.conf)
 This installer will not let you encrypt a swap partition; use a swapfile 
 on an encrypted partition instead. 
 
-If you want automatic partitioning, LVM or RAID, you must use one of the regular installer isos.
-If you want to install on uefi hardware with an installer that has had more extensive testing, 
-use one of the regular installer isos.
-
-
 REMASTERING (Make your own live-CD/DVD/USB)
 
 Run Refracta Snapshot from the applications menu or refractasnapshot-gui 
@@ -157,11 +144,11 @@ See /usr/share/doc/refractasnapshot-base/README.gz for details.
 BUG REPORTS AND SUPPORT LINKS
 
 Comments, suggestions, criticisms, and bug reports are welcome.
-Please report bugs on the official Devuan Bug Tracking System:
+Please report bugs on our github:
 
-	https://bugs.devuan.org
+	https://git.devuan.org/frangamer1892/delphinium-sdk/issues
 
-Support:
+Devuan Support:
 IRC Channel on libera.chat: #devuan
 Support forum: dev1galaxy.org
 
