@@ -42,6 +42,7 @@ base_packages+=(
 	w3m
 	whois
 	mc
+	gdebi
 	nmap
 	neofetch
 )
@@ -62,7 +63,6 @@ extra_packages+=(
 	refractasnapshot-gui
 #	libgtk3-perl    #need to add this for graphical debconf - THIS SUCKS! (buttons off-screen)
 	gvfs-backends
-	gdebi
 	gnome-mines
 	gnome-sudoku
 	gnome-chess
