@@ -4,13 +4,13 @@
 vars+=(username userpass default_shell mkefi grubversion hookscripts)
 arrs+=(custom_deb_packages)
 
-blend_name="devuan-desktop-live_"
+blend_name="delphinium-desktop-live_"
 
-release="chimaera"
-version="4.0.0"
+release="bottlenose"
+version="0.0.1"
 
-username="devuan"
-userpass="devuan"
+username="delphinium"
+userpass="delphinium"
 default_shell="/bin/bash"
 
 # comment to disable:
