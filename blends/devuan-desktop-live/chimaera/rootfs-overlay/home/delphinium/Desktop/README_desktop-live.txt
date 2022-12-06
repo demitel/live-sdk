@@ -22,9 +22,8 @@ CONTENTS
 BOOT TO ANOTHER LANGUAGE
 
 Choose the "Other language" option from the boot menu.
-Press TAB to edit the boot command.
-Backspace to erase "it_IT.UTF-8"
-Type your locale code in its place and then ENTER.
+Press "e" to edit the boot command.
+Replace the locale and keyboard layout with yours.
 Note: When you install the system, your chosen language will be the 
 default in the installed system.
 
@@ -43,12 +42,6 @@ You can remove all the non-free firmware after you reboot into the new
 installation by running (as root or with sudo):
 
 	/root/remove_firmware.sh
-
-
-If you need to reinstall a firmware package, they are located in /firmware
-and can be installed with:
-
-	dpkg -i <package-name>
 
 
 Here is the full list of non-free firmware packages installed:
@@ -98,7 +91,7 @@ If your hardware needs a 32-bit uefi bootloader with a 64-bit operating
 system, install the grub-efi-ia32 package before running the installer. 
 This is true for both graphical and cli installers.
 
-	dpkg -i /grub-efi-ia32
+	dpkg -i /grub-efi-ia32 (autocomplete)
 
 
 Note: UEFI implementations in motherboards vary in their adherence to 

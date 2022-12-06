@@ -19,9 +19,9 @@
    An Operating System (OS) is a set of programs that provide an interface 
    to the computer's hardware. Resource, device, power, and memory management 
    belong to the OS. The core of the OS in charge of operating the circuitry 
-   and managing peripherals is called the kernel. The default flavor of Delphinium 
-   comes with Linux. Most of the basic operating system tools come from 
-   the GNU project; hence the name GNU/Linux.
+   and managing peripherals is called the kernel. The default flavor of
+   Delphinium comes with Linux. Most of the basic operating system tools come
+   from the GNU project; hence the name GNU/Linux.
 
    Installation
    ============
@@ -61,4 +61,5 @@
    ============
 
    This is an official release of the Delphinium system. Please report any 
-   bugs you find to our github repository at https://git.devuan.org/frangamer1892/delphinium-sdk/issues.
+   bugs you find to our github repository at
+   https://git.devuan.org/frangamer1892/delphinium-sdk/issues.
