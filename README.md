@@ -14,13 +14,7 @@ It requires the following packages to be installed in addition to the
 ### Devuan
 
 ```
-xorriso squashfs-tools live-boot syslinux-common
-```
-
-### Gentoo
-
-```
-dev-libs/libisoburn sys-fs/squashfs-tools sys-boot/syslinux
+xorriso squashfs-tools live-boot syslinux-common debootstrap
 ```
 
 ## Initial setup
