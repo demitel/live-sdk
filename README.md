@@ -62,5 +62,5 @@ Once initialized, you can run the helper command:
 build_iso_dist
 ```
 
-The image will automatically be build for you. Once finished, you will be
+The image will be automatically built for you. Once finished, you will be
 able to find it in the `dist/` directory in delphinium-sdk's root.
