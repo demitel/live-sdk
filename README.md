@@ -7,7 +7,7 @@ Delphinium GNU/Linux is a simple distro based in Devuan with the MATE desktop en
 
 delphinium-sdk is designed to be used interactively from a terminal.
 It requires the following packages to be installed in addition to the
-[dependencies required for libdevuansdk](https://git.devuan.org/devuan-sdk/libdevuansdk/src/branch/master/README.md#requirements).
+[dependencies required for libdevuansdk](https://git.devuan.org/frangamer1892/libdevuansdk/src/branch/master/README.md#requirements).
 
 `sudo` permissions are required for the user that is running the build.
 
