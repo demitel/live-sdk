@@ -22,7 +22,7 @@ CONTENTS
 BOOT TO ANOTHER LANGUAGE
 
 Choose the "Other language" option from the boot menu.
-Press "e" to edit the boot command.
+Press TAB to edit the boot command (or "e" if using UEFI).
 Replace the locale and keyboard layout with yours.
 Note: When you install the system, your chosen language will be the 
 default in the installed system.
