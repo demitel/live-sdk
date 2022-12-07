@@ -3,6 +3,8 @@ Delphinium GNU/Linux
 
 Delphinium GNU/Linux is a simple distro based in Devuan, featuring the MATE desktop environment.
 
+Releases at: https://notindiegames.tk/pub/delphinium/
+
 ## Requirements
 
 delphinium-sdk is designed to be used interactively from a terminal.
