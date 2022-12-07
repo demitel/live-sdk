@@ -1,7 +1,7 @@
 Delphinium GNU/Linux
 ========
 
-Delphinium GNU/Linux is a simple distro based in Devuan with the MATE desktop environment.
+Delphinium GNU/Linux is a simple distro based in Devuan, featuring the GNOME Flashback desktop environment.
 
 ## Requirements
 
