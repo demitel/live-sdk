@@ -5,6 +5,8 @@ Delphinium GNU/Linux is a simple distro based in Devuan, featuring the MATE desk
 
 Releases at: https://notindiegames.tk/pub/delphinium/
 
+![Screenshot](https://git.devuan.org/frangamer1892/delphinium-sdk/raw/branch/master/screenshot.png)
+
 ## Requirements
 
 delphinium-sdk is designed to be used interactively from a terminal.
