@@ -1,5 +1,5 @@
 
-                   Delphinium GNU/Linux 0.0.1 "chimaera" *
+                   Delphinium GNU/Linux 0.0.2 "chimaera" *
                 
             Welcome to the reliable world of Delphinium GNU/Linux
 

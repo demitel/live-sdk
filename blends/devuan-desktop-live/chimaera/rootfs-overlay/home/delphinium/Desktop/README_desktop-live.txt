@@ -1,7 +1,7 @@
 DELPHINIUM CHIMAERA DESKTOP-LIVE
 
 
-This is Delphinium 0.0.1 (Chimaera) desktop-live.
+This is Delphinium 0.0.2 (Chimaera) desktop-live.
 
 User name: delphinium		Password: delphinium
 Admin name: root		Password: toor 
