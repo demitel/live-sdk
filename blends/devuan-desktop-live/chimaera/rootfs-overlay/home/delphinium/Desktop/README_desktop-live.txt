@@ -136,8 +136,8 @@ See /usr/share/doc/refractasnapshot-base/README.gz for details.
 
 BUG REPORTS AND SUPPORT LINKS
 
-Comments, suggestions, criticisms, and bug reports are welcome.
-Please report bugs on our github:
+Comments, suggestions, criticisms, and bug reports
+are welcome on our github:
 
 	https://git.devuan.org/frangamer1892/delphinium-sdk/issues
 
