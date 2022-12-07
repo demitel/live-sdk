@@ -52,7 +52,7 @@ extra_packages+=(
 
 	task-desktop
 	task-laptop
-	task-gnome-flashback-desktop
+	task-mate-desktop
 	fontsnaps
 #	task-print-server   ## no package
 #	popularity-contest
