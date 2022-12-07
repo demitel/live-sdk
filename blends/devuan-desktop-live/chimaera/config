@@ -53,7 +53,6 @@ extra_packages+=(
 	task-desktop
 	task-laptop
 	task-mate-desktop
-	fontsnaps
 #	task-print-server   ## no package
 #	popularity-contest
 	refractainstaller-base
